@@ -1,0 +1,33 @@
+name: CustomMenu
+version: 1.0.0
+main: com.example.custommenu.CustomMenuPlugin
+api-version: '1.21'
+authors: [MrUkrop]
+commands:
+  menu:
+    description: Открыть главное меню
+    usage: /menu
+    permission: custommenu.use
+  ah:
+    description: Открыть аукцион
+    usage: /ah
+    permission: custommenu.use
+  warp:
+    description: Телепорт на варп
+    usage: /warp <название>
+    permission: custommenu.warp
+  setwarp:
+    description: Создать или обновить варп
+    usage: /setwarp <название>
+    permission: custommenu.admin
+  delwarp:
+    description: Удалить варп
+    usage: /delwarp <название>
+    permission: custommenu.admin
+permissions:
+  custommenu.use:
+    default: true
+  custommenu.warp:
+    default: true
+  custommenu.admin:
+    default: op
