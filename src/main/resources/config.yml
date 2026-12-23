@@ -1,0 +1,11 @@
+menu:
+  main-title-glyphs: "\uE000"
+  ah-title-glyph: "\uE100"
+  warps-title-glyph: "\uE110"
+  donate-title-glyph: "\uE120"
+
+auction:
+  items-per-page: 45
+
+warps:
+  items-per-page: 45
